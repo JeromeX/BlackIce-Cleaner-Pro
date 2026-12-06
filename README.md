@@ -6,6 +6,20 @@
 
 [Deutsch](#deutsch) · [English](#english) · [Lizenz / License](LICENSE)
 
+## Screenshots / Bildschirmfotos
+
+| Überreste / Leftovers | Programme & Features / Apps & features |
+| --- | --- |
+| [![Überreste / Leftovers](screenshots/leftovers.png)](screenshots/leftovers.png) | [![Programme und Features / Apps and features](screenshots/apps-and-features.png)](screenshots/apps-and-features.png) |
+
+| Deinstallationshistorie / Uninstall history | Aktionsprotokoll / Action history |
+| --- | --- |
+| [![Deinstallationshistorie / Uninstall history](screenshots/uninstall-history.png)](screenshots/uninstall-history.png) | [![Aktionsprotokoll / Action history](screenshots/action-history.png)](screenshots/action-history.png) |
+
+| Über mich / About me |
+| --- |
+| [![Über mich / About me](screenshots/about.png)](screenshots/about.png) |
+
 ## Deutsch
 
 BlackIce Cleaner Pro ist eine Windows-Anwendung zur Verwaltung installierter Programme und zur gezielten Suche nach möglichen Überresten bereits deinstallierter Software. Die Anwendung kombiniert eine moderne Oberfläche mit manueller Auswahl, Registry-Sicherungen und einem nachvollziehbaren Aktionsprotokoll.
