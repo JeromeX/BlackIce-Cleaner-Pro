@@ -1,12 +1,14 @@
 # BlackIce Cleaner Pro
 
-![Version](https://img.shields.io/badge/Version-7.7-005A9E?style=flat-square) ![Windows](https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square) ![Language](https://img.shields.io/badge/Language-DE%20%7C%20EN-6D4CA1?style=flat-square) ![License](https://img.shields.io/badge/Lizenz-Freeware%20%7C%20Private%20Use-16835B?style=flat-square) ![Source](https://img.shields.io/badge/Source-Closed%20Source-343A40?style=flat-square)
+![Version](https://img.shields.io/badge/Version-9.4-005A9E?style=flat-square) ![Windows](https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square) ![Language](https://img.shields.io/badge/Language-DE%20%7C%20EN-6D4CA1?style=flat-square) ![License](https://img.shields.io/badge/Lizenz-Freeware%20%7C%20Private%20Use-16835B?style=flat-square) ![Source](https://img.shields.io/badge/Source-Closed%20Source-343A40?style=flat-square)
 
 **Programme verwalten. Überreste erkennen. Kontrolliert bereinigen.**
 
 [Deutsch](#deutsch) · [English](#english) · [Lizenz / License](LICENSE)
 
 ## Screenshots / Bildschirmfotos
+
+*Ansichten aus einer früheren Version / Screenshots from an earlier version.*
 
 | Überreste / Leftovers | Programme & Features / Apps & features |
 | --- | --- |
@@ -32,6 +34,8 @@ BlackIce Cleaner Pro ist eine Windows-Anwendung zur Verwaltung installierter Pro
 | --- | --- |
 | Windows-Scan | Untersucht typische Programm- und Registry-Speicherorte. |
 | DeepScan | Durchsucht umfassender zugängliche lokale Laufwerke, Benutzerprofile und versteckte Speicherorte. |
+| Registry-Tiefenscan | Sucht gezielt nach freigegebenen Registry-Überresten. |
+| Systemreinigung | Normaler Scan und Tiefenscan für ausgewählte Kategorien; Suchziele, Treffer, Dateipfade und Größen werden angezeigt. Der Tiefenscan umfasst zusätzlich eine DISM-Analyse. |
 | Überreste | Zeigt mögliche Programmordner und Registry-Schlüssel mit Indizien und Schutzstatus an. |
 | Bereinigung | Einzel- und Mehrfachauswahl, Sicherheitsbestätigung, Registry-Export vor Schlüssellöschung, Papierkorb für geeignete Ordner und Ergebnisprüfung. |
 | Programmverwaltung | Übersicht über Win32-, MSI- und Store-/AppX-Anwendungen mit Filtern und Mehrfachauswahl. |
@@ -43,12 +47,15 @@ BlackIce Cleaner Pro ist eine Windows-Anwendung zur Verwaltung installierter Pro
 | Oberfläche | Farbcodierte Anzeigen, Fortschrittsanzeige, moderne Dialoge und DE/EN-Sprachauswahl mit Speicheroption. |
 | Handbuch | Integriertes deutsch- und englischsprachiges Benutzerhandbuch. |
 
-### Neu in Version 7.7
+### Neu in Version 9.4
 
-- Automatische Windows-UAC-Anfrage beim Start.
-- Schlichte blaue BlackIce-Menüüberschrift ohne Icon oder Hintergrund.
-- Bereinigung bereits ab einem ausgewählten, freigegebenen Treffer.
-- Schutzprüfungen, Registry-Sicherungen und Ergebnisprüfung bleiben aktiv.
+- Normaler Systemscan und erweiterter Tiefenscan mit optimierter Dateisuche.
+- Auswählbare Suchkategorien, Suchziele, Status, Trefferzahlen und Dateigrößen.
+- Moderne BlackIce-Oberfläche mit farbiger Statusschrift und filterbaren Ergebnissen.
+- Ausgewählte oder alle Scan-Funde bereinigen, unabhängig vom aktiven Filter bei „Alles bereinigen“; gegebenenfalls einschließlich erkannter Windows-Update-Komponenten.
+- Fortschritts-Popup mit unscharfem Hintergrund, aktuellem Pfad und Bereinigungsergebnissen.
+- Gesperrte oder veränderte Dateien werden übersprungen; fehlgeschlagene Funde bleiben sichtbar.
+- Aktualisiertes Handbuch (DE/EN).
 
 **Release-Status:** Windows-Build, Installer und Funktionstests sind noch nicht verifiziert.
 
@@ -73,7 +80,8 @@ Die Installation erfolgt mit Administratorfreigabe im geschützten Programmordne
 > Deinstallationen und Bereinigungen verändern das System. Falsche Zuordnungen oder Löschungen können Datenverlust, Programmfehler oder Startprobleme verursachen. Erstelle vorab eine vollständige Datensicherung und prüfe jeden Treffer sorgfältig.
 
 - Ein Namens- oder Pfadtreffer allein beweist nicht, dass eine Datei oder ein Registry-Schlüssel entbehrlich ist.
-- Die direkte Bereinigung ist auf bestätigte, eindeutig zuordenbare eigene AppData-Ordner und eigene Software-Registry-Schlüssel beschränkt. Unklare Treffer, Systempfade, andere Benutzerprofile und gemeinsam genutzte Abhängigkeiten bleiben geschützt. Bei unvollständigem Benutzerinventar wird nicht gelöscht. Administratorrechte heben diese Prüfungen nicht auf.
+- Die Überreste-Bereinigung setzt bestätigte Zuordnung und Schutzprüfungen voraus; unklare oder systemkritische Treffer bleiben geschützt. Bei unvollständigem Benutzerinventar wird nicht gelöscht. Administratorrechte heben diese Prüfungen nicht auf.
+- Die separate Systemreinigung erfasst definierte Kategorien, etwa temporäre Dateien, Caches, Fehlerberichte und ältere Protokolle (mindestens sieben Tage alt). Dateien werden nach Bestätigung dauerhaft gelöscht. Update-Komponenten werden über Windows/DISM bereinigt, nicht durch manuelles Löschen aus dem Komponentenspeicher.
 - Unzugängliche Bereiche und Verknüpfungspunkte werden beim Scan übersprungen; Windows-Protokolle können unvollständig sein.
 - Registry-Exporte ersetzen keine vollständige System- oder Datensicherung. Ein vollständiger Fund oder eine vollständige Entfernung aller Überreste ist nicht garantiert.
 
@@ -100,6 +108,8 @@ BlackIce Cleaner Pro is a Windows utility for managing installed applications an
 | --- | --- |
 | Windows scan | Checks common application and registry locations. |
 | Deep scan | Performs a broader search of accessible local drives, user profiles and hidden locations. |
+| Registry deep scan | Searches specifically for eligible registry leftovers. |
+| System cleanup | Normal and deep scans for selected categories, with scan targets, findings, file paths and sizes. The deep scan additionally includes DISM analysis. |
 | Leftovers | Displays potential folders and registry keys with evidence and protection status. |
 | Cleanup | Individual and multiple selection, safety confirmation, registry export before key deletion, Recycle Bin for eligible folders and result verification. |
 | App management | Win32, MSI and Store/AppX inventory with filters and multiple selection. |
@@ -111,12 +121,15 @@ BlackIce Cleaner Pro is a Windows utility for managing installed applications an
 | Interface | Color-coded information, progress, modern dialogs and saved DE/EN language preference. |
 | User manual | Integrated German and English documentation. |
 
-### New in version 7.7
+### New in version 9.4
 
-- Automatic Windows UAC request at launch.
-- Plain blue BlackIce menu heading without an icon or background.
-- Cleanup supports a single selected, eligible finding.
-- Protection checks, registry backups and result verification remain enabled.
+- Normal system scan and extended deep scan with optimized file discovery.
+- Selectable scan categories, targets, status, finding counts and file sizes.
+- Modern BlackIce interface with colored status text and filterable results.
+- Clean selected findings or all scan findings regardless of the active filter when using Clean all, including detected Windows update components where applicable.
+- Cleanup progress popup with blurred background, current path and cleanup results.
+- Locked or changed files are skipped; failed findings remain visible.
+- Updated German and English manuals.
 
 **Release status:** Windows build, installer and functional tests have not yet been verified.
 
@@ -140,7 +153,7 @@ Installation requires administrator approval and uses the protected Program File
 > [!WARNING]
 > Uninstallation and cleanup modify your system. Incorrect identification or deletion can cause data loss, application errors or boot problems. Make a full backup beforehand and review each finding carefully.
 
-A matching name or path alone does not establish that an item is safe to remove. Direct cleanup is limited to confirmed, attributable folders in the current user’s AppData and software registry keys. Uncertain findings, system locations, other user profiles and shared dependencies remain protected. Cleanup is blocked if the user inventory is incomplete. Administrator privileges do not override these checks. Inaccessible areas and reparse points are skipped; Windows logs may be incomplete. Registry exports do not replace full system backups. Complete detection or removal is not guaranteed.
+A matching name or path alone does not establish that an item is safe to remove. Leftover cleanup requires confirmed attribution and protection checks. Uncertain or system-critical findings remain protected. Cleanup is blocked if the user inventory is incomplete. Administrator privileges do not override these checks. Separate system cleanup covers defined categories such as temporary files, caches, error reports and older logs (at least seven days old). Files are permanently deleted after confirmation. Update components are cleaned using Windows/DISM rather than manual deletion from the component store. Inaccessible areas and reparse points are skipped; Windows logs may be incomplete. Registry exports do not replace full system backups. Complete detection or removal is not guaranteed.
 
 ### Support and contact
 
