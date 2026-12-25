@@ -1,0 +1,132 @@
+BlackIce Cleaner Pro – Private Use Freeware License
+Version 1.0 – 06.12.2026 / 2026-12-06
+
+Copyright © 2026 Malte Speck. Alle Rechte vorbehalten.
+Copyright © 2026 Malte Speck. All rights reserved.
+
+DEUTSCH – NUTZUNGSBEDINGUNGEN
+
+1. Geltungsbereich
+Diese Lizenz betrifft BlackIce Cleaner Pro einschließlich seiner vom
+Rechteinhaber bereitgestellten ausführbaren Dateien und eigenen Dokumentation.
+Sie gilt ausschließlich für die Rechte, über die der Rechteinhaber verfügen
+kann. Drittkomponenten unterliegen ihren jeweiligen Lizenzbedingungen.
+
+2. Kostenlose private Nutzung
+Jede natürliche Person erhält unentgeltlich ein einfaches, zeitlich und
+räumlich unbeschränktes Nutzungsrecht, die Software auf eigenen oder mit
+Erlaubnis genutzten Geräten zu installieren und ausschließlich für persönliche,
+private, nicht berufliche und nicht kommerzielle Zwecke zu verwenden. Die
+Anzahl der Geräte ist nicht beschränkt. Gesetzlich zulässige Sicherungskopien
+sind gestattet.
+
+3. Berufliche und organisatorische Nutzung
+Die Nutzung für berufliche, geschäftliche, gewerbliche, behördliche oder
+sonstige organisatorische Zwecke ist von dieser Lizenz nicht umfasst, auch
+wenn keine Gewinnerzielungsabsicht besteht. Dafür ist eine gesonderte
+vorherige Erlaubnis des Rechteinhabers erforderlich.
+
+4. Urheberrecht und Weitergabe
+Die Software ist proprietär (Closed Source). Es besteht kein Anspruch auf
+Herausgabe des Quellcodes. Rechte, die nicht ausdrücklich eingeräumt werden,
+bleiben vorbehalten. Soweit nicht gesetzlich erlaubt oder gesondert gestattet,
+sind insbesondere der Verkauf, die öffentliche Weiterverbreitung von
+Programmkopien, das Anbieten eigener Download-Spiegel, die Unterlizenzierung,
+die Bearbeitung und Verbreitung veränderter Fassungen sowie das Entfernen
+von Rechtehinweisen nicht gestattet. Links zur offiziellen Download-Seite
+dürfen geteilt werden. Rechte aus zwingendem Recht, insbesondere nach
+§§ 69d, 69e und 69g UrhG, sowie einschlägige Plattformrechte bleiben unberührt.
+
+5. Sicherheit und Verantwortung
+Die Software verändert bei entsprechenden Benutzeraktionen Dateien,
+Registry-Einträge oder installierte Programme. Fehlzuordnungen und
+Systemänderungen können Datenverlust, Funktionsstörungen oder Probleme beim
+Windows-Start verursachen. Nutzer sollen vor solchen Aktionen vollständige
+Sicherungen erstellen, Treffer prüfen und nur auf Geräten handeln, für die
+sie die erforderlichen Berechtigungen besitzen. Registry-Exporte sind keine
+vollständige Systemsicherung. Eine vollständige Erkennung oder Entfernung
+aller Überreste wird nicht zugesichert.
+
+6. Gewährleistung und Haftung
+Die Software wird unentgeltlich in ihrem jeweiligen Entwicklungsstand
+bereitgestellt. Eine besondere Garantie für Fehlerfreiheit, bestimmte
+Eigenschaften, Verfügbarkeit, Eignung für einen bestimmten Zweck, Updates
+oder Support wird nicht übernommen. Gewährleistungs- und Haftungsansprüche
+richten sich nach dem jeweils anwendbaren Recht. Zwingende gesetzliche
+Rechte, insbesondere Verbraucherrechte und unabdingbare Haftungstatbestände,
+bleiben uneingeschränkt bestehen. Diese Lizenz schließt insbesondere keine
+Haftung für Vorsatz, grobe Fahrlässigkeit oder Schäden aus der Verletzung
+von Leben, Körper oder Gesundheit aus.
+
+7. Drittkomponenten
+Für mitgelieferte Bibliotheken, Laufzeitkomponenten und sonstige Inhalte
+Dritter gelten deren jeweilige Lizenzbedingungen und Rechtehinweise. Diese
+Lizenz beschränkt keine Rechte, die durch solche Drittanbieter-Lizenzen
+unmittelbar eingeräumt werden.
+
+8. Kontakt
+Lizenzanfragen: https://github.com/JeromeX
+Offizieller YouTube-Kanal: https://www.youtube.com/@MrDudeJX
+
+------------------------------------------------------------
+ENGLISH – TERMS OF USE (translation for convenience)
+
+1. Scope
+This license covers BlackIce Cleaner Pro, including executable files and
+original documentation supplied by the rights holder, solely to the extent
+that the rights holder can grant the relevant rights. Third-party components
+remain subject to their own license terms.
+
+2. Free personal use
+Every individual is granted a non-exclusive, worldwide license of unlimited
+duration, free of charge, to install and use the software on devices they
+own or are authorized to use, exclusively for personal, private,
+non-professional and non-commercial purposes. There is no device limit.
+Backup copies permitted by law are allowed.
+
+3. Professional and organizational use
+Professional, business, commercial, governmental and other organizational
+use is not covered by this license, even if not undertaken for profit. Such
+use requires separate prior permission from the rights holder.
+
+4. Copyright and redistribution
+The software is proprietary and closed source. There is no entitlement to
+receive its source code. Rights not expressly granted are reserved. Except
+where permitted by law or separately authorized, selling copies, publicly
+redistributing software copies, hosting download mirrors, sublicensing,
+modifying and distributing modified versions, and removing rights notices
+are not permitted. Links to the official download page may be shared.
+Mandatory statutory rights, including those under sections 69d, 69e and 69g
+of the German Copyright Act (UrhG), and applicable platform rights are
+unaffected.
+
+5. Safety and responsibility
+When the user initiates relevant actions, the software modifies files,
+registry entries or installed applications. Incorrect identification and
+system changes may cause data loss, malfunctions or Windows boot problems.
+Users should make full backups beforehand, review findings and only act on
+devices for which they have the required authorization. Registry exports
+are not full system backups. Complete detection or removal of all leftovers
+is not guaranteed.
+
+6. Warranty and liability
+The software is supplied free of charge in its current state of development.
+No special guarantee of error-free operation, specific characteristics,
+availability, fitness for a particular purpose, updates or support is given.
+Warranty and liability claims are governed by applicable law. Mandatory
+statutory rights, including consumer rights and non-excludable liabilities,
+remain fully unaffected. In particular, this license does not exclude
+liability for intentional misconduct, gross negligence or injury to life,
+body or health.
+
+7. Third-party components
+Bundled libraries, runtime components and other third-party content are
+subject to their respective licenses and rights notices. This license does
+not restrict rights granted directly under such third-party licenses.
+
+8. Contact
+License inquiries: https://github.com/JeromeX
+Official YouTube channel: https://www.youtube.com/@MrDudeJX
+
+In the event of discrepancies, the German text governs to the extent
+permitted by applicable law.

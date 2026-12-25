@@ -1,3 +1,23 @@
+<!-- JEROMEX-LICENSE-START -->
+<div align="center">
+
+![Closed Source](https://img.shields.io/badge/Source-Closed-e11d48?style=for-the-badge)
+![Private Use](https://img.shields.io/badge/License-Private_Use_Only-0891b2?style=for-the-badge)
+![Freeware](https://img.shields.io/badge/Price-Freeware-16a34a?style=for-the-badge)
+![Commercial Use](https://img.shields.io/badge/Commercial_Use-Prohibited-dc2626?style=for-the-badge)
+
+**Proprietary Software · Free for private use only**
+
+Kostenlose Privatnutzung · Keine kommerzielle Nutzung · Closed Source
+
+[License / Lizenz](LICENSE)
+
+Copyright © 2026 Malte Speck (JeromeX)
+
+</div>
+
+<!-- JEROMEX-LICENSE-END -->
+
 # BlackIce Cleaner Pro
 
 ![Version](https://img.shields.io/badge/Version-10.3-005A9E?style=flat-square) ![Windows](https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square) ![Language](https://img.shields.io/badge/Language-DE%20%7C%20EN-6D4CA1?style=flat-square) ![License](https://img.shields.io/badge/Lizenz-Freeware%20%7C%20Private%20Use-16835B?style=flat-square) ![Source](https://img.shields.io/badge/Source-Closed%20Source-343A40?style=flat-square)
